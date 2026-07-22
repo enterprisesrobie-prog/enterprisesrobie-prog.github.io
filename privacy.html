@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — RADos Data Connector</title>
+<style>
+  :root { color-scheme: light; --ink:#1F2430; --muted:#6B7280; --purple:#7C3AED; --line:#E5E7EB; }
+  html { background:#ffffff; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         background:#ffffff; color:var(--ink); max-width:760px; margin:0 auto; padding:48px 24px; line-height:1.6; }
+  h1 { font-size:1.9rem; margin-bottom:4px; }
+  .sub { color:var(--muted); margin-top:0; }
+  h2 { font-size:1.15rem; margin-top:2rem; color:var(--purple); }
+  a { color:var(--purple); }
+  .rule { border:0; border-top:1px solid var(--line); margin:2rem 0; }
+  .muted { color:var(--muted); font-size:0.9rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — RADos Data Connector</h1>
+<p class="sub">Last updated: July 22, 2026</p>
+
+<p>The <strong>RADos Data Connector</strong> ("the App") is a private financial-reporting integration
+operated by <strong>Robie Enterprises LLC</strong> ("RobieE," "we," "us") of Carmel, Indiana, on behalf of
+RAD Alpine. This policy explains what data the App accesses through Intuit QuickBooks Online, how we use
+and protect it, and the choices available to the account owner.</p>
+
+<h2>1. Who the App serves</h2>
+<p>The App is a <strong>private, single-organization</strong> integration. It is not published to the
+Intuit App Store, is not offered to the general public, and connects only to the QuickBooks Online
+companies of RAD Alpine and its affiliated entities, with the account owner's authorization.</p>
+
+<h2>2. What data we access</h2>
+<p>Using the Intuit QuickBooks Online API and the <code>com.intuit.quickbooks.accounting</code> scope, the
+App accesses, on a <strong>read-only</strong> basis, accounting-report data — primarily Profit &amp; Loss and
+Balance Sheet figures — for the connected companies. We do not create, edit, or delete any records in
+QuickBooks, and the App has no ability to move money or initiate any transaction.</p>
+
+<h2>3. What we do with it</h2>
+<p>The data is used for one purpose: to populate the RADos financial dashboard the account owner uses to
+review their business performance. We do not sell, rent, or share this data with any third party, and we
+do not use it for advertising or for training public machine-learning models.</p>
+
+<h2>4. How we store and protect it</h2>
+<ul>
+  <li><strong>Least data, least time.</strong> We hold only the summary figures the dashboard needs, only
+      for as long as we operate the product.</li>
+  <li><strong>Encryption.</strong> Data is transmitted over TLS and stored encrypted at rest.</li>
+  <li><strong>Credentials.</strong> API credentials and tokens are stored in a secured local keystore,
+      never in shared documents, chat, or public code.</li>
+  <li><strong>Access control.</strong> The dashboard is access-gated, and each client's data is isolated
+      from any other client's.</li>
+</ul>
+
+<h2>5. Retention and deletion</h2>
+<p>We retain connected data only while the App is in active use. On termination, we export the data to the
+account owner in a portable format and delete it from our systems within <strong>30 days</strong>, confirming
+deletion in writing. The account owner may disconnect the App at any time from within QuickBooks
+(<em>Apps → Connected apps → Disconnect</em>), which revokes our access going forward.</p>
+
+<h2>6. No consumer personal data</h2>
+<p>The App handles business financial data only. It does not collect end-consumer personally identifiable
+information, and it is not directed to children.</p>
+
+<h2>7. Incidents</h2>
+<p>If data is ever exposed, we contain it (revoke access, rotate affected credentials), notify the account
+owner promptly, and remediate. </p>
+
+<hr class="rule">
+<h2>Contact</h2>
+<p>Questions about this policy or the data the App holds:<br>
+Robie Enterprises LLC · <a href="mailto:enterprisesrobie@gmail.com">enterprisesrobie@gmail.com</a></p>
+<p class="muted">This policy applies solely to the RADos Data Connector integration described above.</p>
+</body>
+</html>
